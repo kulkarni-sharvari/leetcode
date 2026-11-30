@@ -21,9 +21,9 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 └── README.md
 ```
 
-## Problems Solved (56)
+## Problems Solved (80)
 
-### Easy (20)
+### Easy (25)
 
 | # | Title | Topics | Solution |
 |---|-------|--------|----------|
@@ -42,13 +42,18 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | 217 | Contains Duplicate | Array, Hash Table | [Link](./easy/217_ContainsDuplicates.py) |
 | 226 | Invert Binary Tree | Tree, DFS | [Link](./easy/226_InvertBinaryTree.py) |
 | 242 | Valid Anagram | String, Hash Table | [Link](./easy/242_Anagram.py) |
+| 257 | Binary Tree Paths | Tree, DFS, Backtracking | [Link](./easy/257_BTPath.py) |
 | 543 | Diameter of Binary Tree | Tree, DFS | [Link](./easy/543_diameterOfBT.py) |
 | 572 | Subtree of Another Tree | Tree, DFS | [Link](./easy/572_SubtreeOfAnotherTree.py) |
 | 617 | Merge Two Binary Trees | Tree, DFS | [Link](./easy/MergeBinaryTrees.py) |
+| 703 | Kth Largest Element in a Stream | Heap, Design | [Link](./easy/703_KthLargestInStream.py) |
 | 704 | Binary Search | Binary Search | [Link](./easy/704_BinarySearch.py) |
+| 733 | Flood Fill | Graph, DFS | [Link](./easy/733_FloodFill.py) |
+| 1046 | Last Stone Weight | Heap | [Link](./easy/1046_LastStoneWeight.py) |
+| 1863 | Sum of All Subset XOR Totals | Backtracking, Bit Manipulation | [Link](./easy/1863_XORSumOfSubset.py) |
 | 3238 | Find the Number of Winning Players | Array, Hash Table | [Link](./easy/3238_FindTheNumberOfWinningPlayers.py) |
 
-### Medium (29)
+### Medium (44)
 
 | # | Title | Topics | Solution |
 |---|-------|--------|----------|
@@ -56,14 +61,24 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | 3 | Longest Substring Without Repeating Characters | Sliding Window, Hash Table | [Link](./medium/3_LongestSubstringWithoutRepeatingCharacters.py) |
 | 11 | Container With Most Water | Two Pointers, Array | [Link](./medium/11_ContainerWithMostWater.py) |
 | 15 | 3Sum | Two Pointers, Array | [Link](./medium/15_3Sum.py) |
+| 17 | Letter Combinations of a Phone Number | Backtracking, String | [Link](./medium/17_LettersInPhone.py) |
 | 19 | Remove Nth Node From End of List | Linked List, Two Pointers | [Link](./medium/19_RemoveNthNode.py) |
 | 36 | Valid Sudoku | Array, Hash Table | [Link](./medium/36_ValidSudoku.py) |
+| 39 | Combination Sum | Backtracking, Array | [Link](./medium/39_CombinationSum.py) |
+| 40 | Combination Sum II | Backtracking, Array | [Link](./medium/40_CombinationII.py) |
+| 46 | Permutations | Backtracking, Array | [Link](./medium/46_Permutations.py) |
 | 49 | Group Anagrams | Array, Hash Table | [Link](./medium/49_GroupAnagram.py) |
 | 74 | Search a 2D Matrix | Binary Search | [Link](./medium/74_Search2DMatrix.py) |
+| 77 | Combinations | Backtracking | [Link](./medium/77_Combinations.py) |
+| 78 | Subsets | Backtracking, Array | [Link](./medium/78_subsets.py) |
+| 90 | Subsets II | Backtracking, Array | [Link](./medium/90_subsetII.py) |
+| 93 | Restore IP Addresses | Backtracking, String | [Link](./medium/93_RestoreIpAddress.py) |
 | 98 | Validate Binary Search Tree | Tree, DFS | [Link](./medium/98_ValidateBST.py) |
 | 102 | Binary Tree Level Order Traversal | Tree, BFS | [Link](./medium/102_BTLevelOrderTraversal.py) |
 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | Tree, DFS | [Link](./medium/106_ConstructBTInorderAndPostorder.py) |
+| 113 | Path Sum II | Tree, DFS, Backtracking | [Link](./medium/113_PathSum2.py) |
 | 128 | Longest Consecutive Sequence | Array, Hash Table | [Link](./medium/128_Longest_ConsecutiveSequence.py) |
+| 131 | Palindrome Partitioning | Backtracking, String | [Link](./medium/131_PalindromePartitioning.py) |
 | 138 | Copy List with Random Pointer | Linked List, Hash Table | [Link](./medium/138_CopyListWithRandomPointer.py) |
 | 143 | Reorder List | Linked List, Two Pointers | [Link](./medium/143_ReorderList.py) |
 | 146 | LRU Cache | Design, Hash Table, Linked List | [Link](./medium/146_LRUCache.py) |
@@ -71,18 +86,23 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | 155 | Min Stack | Stack, Design | [Link](./medium/155_MinStack.py) |
 | 167 | Two Sum II - Input Array Is Sorted | Two Pointers, Array | [Link](./medium/167_TwoSumII.py) |
 | 199 | Binary Tree Right Side View | Tree, BFS | [Link](./medium/199_BTRightSideView.py) |
+| 200 | Number of Islands | Graph, DFS/BFS | [Link](./medium/200_NumberOfIslands.py) |
+| 208 | Implement Trie (Prefix Tree) | Trie, Design | [Link](./medium/208_ImplementTrie.py) |
+| 211 | Design Add and Search Words Data Structure | Trie, Design, DFS | [Link](./medium/218_DesignAddSearchWords.py) |
+| 216 | Combination Sum III | Backtracking | [Link](./medium/216_CombinationSum3.py) |
 | 236 | Lowest Common Ancestor of a Binary Tree | Tree, DFS | [Link](./medium/236_LowerstCommonAncestorBT.py) |
 | 238 | Product of Array Except Self | Array, Prefix Sum | [Link](./medium/238_ProductArrayExceptSelf.py) |
 | 287 | Find the Duplicate Number | Array, Two Pointers | [Link](./medium/287_FindDuplicateNumber.py) |
 | 347 | Top K Frequent Elements | Array, Hash Table | [Link](./medium/347_TopKFrequentElements.py) |
 | 560 | Subarray Sum Equals K | Array, Hash Table, Prefix Sum | [Link](./medium/560_SubArraySumEqualsK.py) |
 | 739 | Daily Temperatures | Stack, Array | [Link](./medium/739_DailyTemperatures.py) |
+| 784 | Letter Case Permutation | Backtracking, String | [Link](./medium/784_LetterCasePermutation.py) |
 | 853 | Car Fleet | Stack, Array | [Link](./medium/853_CarFleet.py) |
 | 875 | Koko Eating Bananas | Binary Search | [Link](./medium/875_KokoEatsBanana.py) |
 | 981 | Time Based Key-Value Store | Design, Hash Table | [Link](./medium/981_TimeBasedKeyValueStore.py) |
 | 1448 | Count Good Nodes in Binary Tree | Tree, DFS | [Link](./medium/1448_CountGoodNodesBT.py) |
 
-### Hard (7)
+### Hard (11)
 
 | # | Title | Topics | Solution |
 |---|-------|--------|----------|
@@ -90,9 +110,13 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | 23 | Merge k Sorted Lists | Linked List, Heap | [Link](./hard/23_MergeKSortedLists.py) |
 | 25 | Reverse Nodes in k-Group | Linked List | [Link](./hard/25_ReverseInKGroups.py) |
 | 42 | Trapping Rain Water | Two Pointers, Stack | [Link](./hard/42_TrappingRainWater.py) |
+| 51 | N-Queens | Backtracking | [Link](./hard/51_NQueens.py) |
 | 76 | Minimum Window Substring | Sliding Window, Hash Table | [Link](./hard/76_MinWindow.py) |
 | 84 | Largest Rectangle in Histogram | Stack, Array | [Link](./hard/84_LargestRectangleHistogram.py) |
+| 124 | Binary Tree Maximum Path Sum | Tree, DFS | [Link](./hard/124_BinaryTreeMaxPathSum.py) |
+| 212 | Word Search II | Trie, Backtracking | [Link](./hard/212_WordSearch2.py) |
 | 239 | Sliding Window Maximum | Sliding Window, Deque | [Link](./hard/239_SlidingWindowMaximum.py) |
+| 297 | Serialize and Deserialize Binary Tree | Tree, Design, DFS/BFS | [Link](./hard/287_SerializeDeserializeBt.py) |
 
 ## In Progress
 
@@ -132,6 +156,9 @@ python medium/49_GroupAnagram.py
 - Prefix Sum
 - Design (LRU Cache, Min Stack, Time-based KV Store)
 - Backtracking
+- Graphs (DFS/BFS, Flood Fill)
+- Tries
+- Heaps
 
 ## Contributing
 
